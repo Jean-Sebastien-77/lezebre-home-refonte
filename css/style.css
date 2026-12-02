@@ -894,7 +894,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .final__lead { margin-top: 1.5rem; font-size: clamp(1.0625rem, 1rem + 0.5vw, 1.35rem); color: var(--ink-soft); }
 .final__text { padding-bottom: clamp(1rem, 4vw, 5rem); }
 .final__zebra { display: block; margin: 0 calc(var(--edge) * -1) 0 auto; width: min(100%, 30rem); transform: translate3d(0, calc((1 - min(var(--p, 0.5) * 2, 1)) * 14%), 0); }
-.final__zebra img { width: 100%; transform: scaleX(-1); }
+.final__zebra img { width: 100%; } /* le zèbre fourni le 2026-12-02 regarde déjà vers le texte : plus de retournement */
 @media (min-width: 900px) {
   .final__grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
   .final__zebra { width: calc(100% + var(--edge)); max-width: 46rem; }
