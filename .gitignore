@@ -1,0 +1,6 @@
+# Fichiers de travail et notes internes : ils restent sur le poste, ils ne sont pas publiés
+.DS_Store
+tmp/
+src-site/
+notes/
+NOTE-REFONTE.md
